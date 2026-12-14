@@ -19,8 +19,8 @@ I started by building a strong foundation in **C programming** and have since ex
 
 ### Languages
 
-- **Python** — current focus
-- **C** — core foundation
+- **Python**: current focus
+- **C**: core foundation
 - Shell / Bash
 
 ### Development
@@ -45,23 +45,48 @@ I started by building a strong foundation in **C programming** and have since ex
 
 <img src="assets/headings/projects.svg" alt="Projects">
 
-My repositories document my progress at **42 Heilbronn**, from the first exercises of the Piscine to increasingly complex software projects.
+This repository documents my progress at **42 Heilbronn**, from the first exercises of the Piscine to increasingly complex software projects.
 
-Some of the projects I have worked on include:
+### Curriculum Overview
 
-- **Libft** — building a personal C library from scratch
-- **get_next_line** — reading files line by line using file descriptors and dynamic memory
-- **ft_printf** — recreating core functionality of the C `printf` function
-- **push_swap** — algorithmic sorting with a restricted set of stack operations
-- **Born2beroot** — Linux system administration and server configuration
-- **A-Maze-ing** — maze generation, pathfinding and problem solving with Python
-- **[Codexion](Core-Curriculum/Milestone-3/Codexion/)** — C, POSIX threads, synchronization, and FIFO/EDF scheduling
-- **[Fly-in](Core-Curriculum/Milestone-3/Fly-in/)** — Python, graph algorithms, drone scheduling, capacity management and simulation
-- **[Call Me Maybe](Core-Curriculum/Milestone-3/Call-Me-Maybe/)** — Python, LLM function calling, constrained decoding and structured output
+| Section | Technical Focus |
+|---|---|
+| [Piscine](Piscine/) | C, Shell and Unix fundamentals |
+| [Milestone 0](Core-Curriculum/Milestone-0/) | C programming and reusable libraries |
+| [Milestone 1](Core-Curriculum/Milestone-1/) | Algorithms and file handling |
+| [Milestone 2](Core-Curriculum/Milestone-2/) | Python and Linux administration |
+| [Milestone 3](Core-Curriculum/Milestone-3/) | Concurrency, simulation and AI |
+| [Group Projects](Core-Curriculum/Group-Projects/) | Collaborative software development |
 
-[Explore Milestone 3](Core-Curriculum/Milestone-3/README.md)
+### Milestone 0
 
-These projects have allowed me to progress from low-level programming in **C** toward increasingly complex problem solving and software development with **Python**, including simulation systems and AI-related applications.
+- **[Libft](Core-Curriculum/Milestone-0/libft/):** Building a personal C library from scratch.
+
+### Milestone 1
+
+- **[get_next_line](Core-Curriculum/Milestone-1/get_next_line/):** Reading files line by line using file descriptors and dynamic memory.
+- **[ft_printf](Core-Curriculum/Milestone-1/ft_printf/):** Recreating the core functionality of printf in C.
+- **[push_swap](Core-Curriculum/Milestone-1/Push_Swap/):** Algorithmic sorting using restricted stack operations.
+
+### Milestone 2
+
+- **[Born2beRoot](Core-Curriculum/Milestone-2/Born2beRoot/):** Linux system administration and server configuration.
+- **[A-Maze-ing](Core-Curriculum/Milestone-2/A-Maze-ing/):** Maze generation and pathfinding in Python.
+- **[Python Modules 00 to 10](Core-Curriculum/Milestone-2/Python/):** Python fundamentals, object-oriented programming, design patterns, data validation and functional programming.
+
+### Milestone 3
+
+- **[Codexion](Core-Curriculum/Milestone-3/Codexion/):** Concurrent programming in C using POSIX threads, synchronization and scheduling algorithms.
+- **[Fly-in](Core-Curriculum/Milestone-3/Fly-in/):** Drone scheduling and simulation using Python and graph algorithms.
+- **[Call Me Maybe](Core-Curriculum/Milestone-3/Call-Me-Maybe/):** LLM function calling, constrained decoding and structured JSON output.
+
+### Group Projects
+
+- **[The Mighty Gyros](Core-Curriculum/Group-Projects/Core-Games/The_Mighty_Gyros/):** Collaborative game bot development in C.
+- **[Rush00](Core-Curriculum/Group-Projects/Rushes/Rush00/):** Team-based C programming challenge.
+- **[Rush01](Core-Curriculum/Group-Projects/Rushes/Rush01/):** Collaborative programming challenge.
+
+These projects document my progression from low-level programming in C to more complex software development with Python.
 
 <img src="assets/headings/peer-learning.svg" alt="Peer-to-Peer Learning">
 
@@ -89,3 +114,5 @@ My goal is not only to learn programming languages, but to continuously improve 
 
 **Eleftherios Kypraios**
 42 Heilbronn
+
+[Personal Portfolio](https://elef.me)

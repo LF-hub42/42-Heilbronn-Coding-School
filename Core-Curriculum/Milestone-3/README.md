@@ -30,7 +30,7 @@ focus is coordinating access to shared resources between concurrent threads.
 
 - Each coder runs in its own POSIX thread.
 - Mutexes and condition variables protect shared state and coordinate dongle access.
-- FIFO orders dongle requests by arrival; Earliest Deadline First (EDF) gives
+- FIFO orders dongle requests by arrival. Earliest Deadline First (EDF) gives
   priority to the earliest burnout deadline.
 - A monitor thread detects burnout and checks whether all coders have completed
   the required number of compiles.

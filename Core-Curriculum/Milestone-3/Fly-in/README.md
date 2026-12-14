@@ -22,7 +22,7 @@ Rules implemented (from the Fly-in v3.0 subject):
   connection for one turn and must arrive on the next one.
 - `blocked` zones can never be entered.
 
-Python 3.10+ is required. No graph library is used; all algorithms are
+Python 3.10+ is required. No graph library is used. All algorithms are
 written in the project (`heapq`, `re`, `os`, `sys` and `typing` only).
 
 ## Instructions
@@ -77,12 +77,12 @@ connection: corridor-roof
 connection: roof-goal
 ```
 
-The parser (`src/parser.py`) enforces: `nb_drones` first and positive; exactly
-one `start_hub` and one `end_hub`; unique zone names without dashes or
-spaces; integer coordinates; connections only between previously defined
-zones; no duplicate connections (including reversed ones); only the known
+The parser (`src/parser.py`) enforces: `nb_drones` first and positive, exactly
+one `start_hub` and one `end_hub`, unique zone names without dashes or
+spaces, integer coordinates, connections only between previously defined
+zones, no duplicate connections (including reversed ones), only the known
 metadata keys (`zone`, `color`, `max_drones` for zones, `max_link_capacity`
-for connections) in any order; valid zone types; positive capacities.
+for connections) in any order, valid zone types and positive capacities.
 `max_drones` on the start and end hubs is ignored. Blank lines and `#`
 comments (full-line, or inline after whitespace) are ignored. Line-specific
 parser errors report the line number and cause, for example
@@ -92,7 +92,7 @@ definitions are whole-file errors and are reported at end of file without a
 line number.
 
 A map whose end hub cannot be reached from the start hub is not a parsing
-error; it is reported as `Error: No path from start to end`.
+error. It is reported as `Error: No path from start to end`.
 
 ## Output format
 
@@ -115,7 +115,7 @@ D2-goal
 ## Algorithms
 
 - **Reachability** (`Graph.find_path`): Dijkstra with `heapq` over the zones
-  (restricted cost 2, others 1, blocked excluded; priority zones preferred on
+  (restricted cost 2, others 1, blocked excluded, with priority zones preferred on
   ties). It is used to detect an unreachable end hub before scheduling.
 - **Scheduling** (`src/scheduler.py`): a time-expanded reservation scheduler.
   Drones are planned one after another. For each drone, a search over
@@ -133,7 +133,7 @@ D2-goal
 - **Execution** (`Simulation.step`): replays each drone's precomputed action
   turns and produces the output lines.
 - The planner is greedy: it does not guarantee the optimal number of turns.
-  A planned move can occasionally look odd; for instance on
+  A planned move can occasionally look odd, for instance on
   `medium/03_priority_puzzle` drone 4 enters a restricted zone and then
   returns to the start hub. It is legal (the start hub is unlimited) and does
   not add turns there: the priority route is limited to one drone per turn,
@@ -147,11 +147,11 @@ Structure: `Zone`, `Connection`, `Graph`, `Parser` (+ `ParseError`), `Drone`,
 `--visual` replaces the plain output with a readable colored view (the plain
 mode is unchanged and has no escape codes, so it stays machine-readable):
 
-- a legend of all zones (color, type, capacity, start/end);
+- a legend of all zones (color, type, capacity, start/end)
 - for each turn, the movement tokens colored with the color of their
   destination zone, the occupied zones with `[count/capacity]` and drone IDs,
   restricted and priority zones tagged, the drones still at the start, and the
-  drones in flight on a restricted connection;
+  drones in flight on a restricted connection
 - a final line with the number of drones and turns.
 
 Known color names (red, green, yellow, blue, magenta, purple, cyan, white,
@@ -172,7 +172,7 @@ make lint
   guard.
 - `tests/validator.py`: an independent replay validator that reads the map
   itself and checks the printed output against the movement and capacity
-  rules; `tests/test_benchmarks.py` runs it on all maps and checks that it
+  rules. `tests/test_benchmarks.py` runs it on all maps and checks that it
   rejects broken output.
 - `tests/test_visual.py`: ANSI colors never alter the movement tokens.
 - `tests/test_basic.py` and `tests/test_capacity.py` are small scripts
@@ -184,8 +184,8 @@ Turns obtained from the local benchmark map files and validated by the
 independent validator (no violations on any map), compared with the optimum
 stated in the subject:
 
-The local files have not been verified against official subject fixtures;
-the repository contains no official archive provenance or checksums. These
+The local files have not been verified against official subject fixtures.
+The repository contains no official archive provenance or checksums. These
 results describe only the files currently present under `maps/easy`,
 `maps/medium`, and `maps/hard`.
 
@@ -209,7 +209,7 @@ results describe only the files currently present under `maps/easy`,
   the 1.25x limit (5) derived from that optimum. This appears to be a
   discrepancy in the map data, not the algorithm, and should be confirmed
   against the original intranet archive.
-- The planner is greedy and its optimality is not proven; results on other
+- The planner is greedy and its optimality is not proven. Results on other
   maps are validated for correctness but not for minimality.
 - Performance was checked only informally (a 300-drone variant of
   `hard/03_ultimate_challenge` completed in under a second).
@@ -218,8 +218,8 @@ results describe only the files currently present under `maps/easy`,
 
 - Fly-in v3.0 subject (42 curriculum).
 - Python documentation: `heapq`, `typing`, `unittest`, `re`.
-- PEP 8, PEP 257, PEP 484; flake8 and mypy documentation.
-- Dijkstra's algorithm; time-expanded graphs and reservation tables
+- PEP 8, PEP 257, PEP 484, flake8 and mypy documentation.
+- Dijkstra's algorithm, time-expanded graphs and reservation tables
   (prioritized planning) in multi-agent path finding.
 - ANSI escape codes (SGR) and the `NO_COLOR` convention (no-color.org).
 

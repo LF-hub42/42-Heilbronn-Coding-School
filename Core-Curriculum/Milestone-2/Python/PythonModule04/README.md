@@ -1,6 +1,3 @@
-
-
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🗄️ Data Archivist
@@ -65,7 +62,7 @@ The standard Python types and collections allowed by the subject include:
 
 ## 📂 Exercises
 
-### Exercise 0 — Ancient Text Recovery
+### Exercise 0: Ancient Text Recovery
 
 `ft_ancient_text`
 
@@ -95,7 +92,7 @@ python3 ft_ancient_text.py ancient_fragment.txt
 The program reads the archive fragment, displays its contents, and closes the
 file afterwards.
 
-### Exercise 1 — Archive Creation
+### Exercise 1: Archive Creation
 
 `ft_archive_creation`
 
@@ -133,7 +130,7 @@ Saving data to 'new_fragment.txt'
 Data saved in file 'new_fragment.txt'.
 ```
 
-### Exercise 2 — Stream Management
+### Exercise 2: Stream Management
 
 `ft_stream_management`
 
@@ -163,7 +160,7 @@ Example:
 [STDERR] Error opening file 'foo': [Errno 2] No such file or directory: 'foo'
 ```
 
-### Exercise 3 — Vault Security
+### Exercise 3: Vault Security
 
 `ft_vault_security`
 
@@ -246,9 +243,9 @@ new files.
 
 Exercise 2 introduces the three standard streams:
 
-- `stdin` — receives input
-- `stdout` — normal program output
-- `stderr` — error messages
+- `stdin`: receives input
+- `stdout`: normal program output
+- `stderr`: error messages
 
 Keeping these streams separate makes command-line programs easier to use and
 allows errors to be handled independently from normal output.
@@ -285,4 +282,3 @@ The project was developed using Python 3.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````

@@ -232,7 +232,7 @@ Every dongle keeps a heap of pending requests ordered by the arrival sequence
 of that dongle. A coder is served once its own request sits at the root of the
 heap, the dongle is not held, and the cooldown has expired.
 
-The two dongles are acquired **sequentially**, one after the other — not
+The two dongles are acquired **sequentially**, one after the other, not
 atomically. To make this safe, every coder always requests the two dongles in
 the same consistent order, derived from their addresses. Because all threads
 follow the same global order, no circular wait can form.
@@ -279,7 +279,7 @@ as the ordering criterion in `fifo` mode.
   pending requests from the queues and wakes the other waiters.
 
 These measures target the circular-wait and hold-and-wait conditions on the
-acquisition paths; mutual exclusion on a dongle is of course still required by
+acquisition paths. Mutual exclusion on a dongle is of course still required by
 the problem itself.
 
 ### Starvation and scheduling
@@ -291,7 +291,7 @@ the problem itself.
   both dongles while it waits for its pair.
 
 This does not guarantee that burnout can be avoided for every possible
-combination of parameters — with tight timings there may simply not be enough
+combination of parameters. With tight timings there may simply not be enough
 dongle time for all coders. What the scheduler guarantees is the ordering
 policy, not feasibility.
 
@@ -342,21 +342,21 @@ policy, not feasibility.
 The simulation runs one `pthread` per coder plus one monitor thread, all
 created at start-up and joined at the end.
 
-- **Dongle mutexes** — each dongle has its own mutex protecting its held flag,
+- **Dongle mutexes**: each dongle has its own mutex protecting its held flag,
   its cooldown timestamp, and its request queue.
-- **Dongle condition variables** — a coder waiting for a dongle blocks on the
+- **Dongle condition variables**: a coder waiting for a dongle blocks on the
   dongle's condition variable instead of busy-looping. A release or a stop
   broadcasts to it.
-- **Coder mutexes** — each coder has a mutex guarding its last compile time and
+- **Coder mutexes**: each coder has a mutex guarding its last compile time and
   its compile counter, which both the coder and the monitor read.
-- **State mutex and condition variable** — shared simulation state, in
+- **State mutex and condition variable**: shared simulation state, in
   particular the stop flag, is guarded by `state_mutex`. Coders broadcast on
-  `state_cond` when they finish a compile; the monitor waits on it.
-- **Timed condition waits** — waits are bounded by an absolute deadline, either
+  `state_cond` when they finish a compile. The monitor waits on it.
+- **Timed condition waits**: waits are bounded by an absolute deadline, either
   a cooldown expiry or a burnout deadline, so threads wake up exactly when
   something is due rather than by polling.
-- **Log mutex** — serializes all output.
-- **Binary heaps** — every dongle owns a small binary heap of pending requests.
+- **Log mutex**: serializes all output.
+- **Binary heaps**: every dongle owns a small binary heap of pending requests.
   The comparator implements the active policy, so the next request to serve is
   always the heap root. Requests can also be removed from the middle of the
   heap when a coder abandons its attempt.
@@ -368,7 +368,7 @@ writing a lot of code. The main things I took away from it:
 
 - Designing a program around several threads that share a limited resource.
 - Using mutexes and condition variables properly, including the fact that a
-  predicate has to be checked under the same mutex that the wait uses —
+  predicate has to be checked under the same mutex that the wait uses,
   otherwise a signal can be lost.
 - Avoiding deadlocks in practice: consistent lock ordering, and avoiding
   hold-and-wait by taking both resources together.

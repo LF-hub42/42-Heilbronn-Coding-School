@@ -1,5 +1,3 @@
-
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🧙 FuncMage
@@ -69,7 +67,7 @@ processing.
 
 Global variables are forbidden.
 
-## 🧙 Exercise 0 — Lambda Sanctum
+## 🧙 Exercise 0: Lambda Sanctum
 
 **File:** `lambda_spells.py`
 
@@ -171,7 +169,7 @@ Testing spell transformer...
 The main question of this exercise is when a lambda makes code more concise
 and when a regular function is easier to understand.
 
-## ✨ Exercise 1 — Higher Realm
+## ✨ Exercise 1: Higher Realm
 
 **File:** `higher_magic.py`
 
@@ -255,7 +253,7 @@ Original: 10, Amplified: 30
 This exercise demonstrates how higher-order functions make it possible to
 reuse and compose existing behaviour.
 
-## 🔮 Exercise 2 — Memory Depths
+## 🔮 Exercise 2: Memory Depths
 
 **File:** `scope_mysteries.py`
 
@@ -365,7 +363,7 @@ Recall 'unknown': Memory not found
 This exercise demonstrates how closures can preserve state without relying on
 global variables.
 
-## 📚 Exercise 3 — Ancient Library
+## 📚 Exercise 3: Ancient Library
 
 **File:** `functools_artifacts.py`
 
@@ -483,7 +481,7 @@ Unknown spell type
 This exercise shows how `functools` provides tools for composing, optimizing
 and dispatching functions.
 
-## 🏰 Exercise 4 — Master's Tower
+## 🏰 Exercise 4: Master's Tower
 
 **File:** `decorator_mastery.py`
 
@@ -739,4 +737,3 @@ just implementing them.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````

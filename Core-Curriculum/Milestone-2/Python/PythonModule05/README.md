@@ -1,6 +1,3 @@
-
-
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🧬 Code Nexus
@@ -56,7 +53,7 @@ ex2/
 
 ## 🧬 Exercises
 
-### Exercise 0 — Data Processor
+### Exercise 0: Data Processor
 
 `data_processor.py`
 
@@ -143,7 +140,7 @@ Numeric value 1: 2
 Numeric value 2: 3
 ```
 
-### Exercise 1 — Polymorphic Processing of a Data Stream
+### Exercise 1: Polymorphic Processing of a Data Stream
 
 `data_stream.py`
 
@@ -195,7 +192,7 @@ After additional processors are registered, the same stream can contain
 numeric values, text and log entries, with each type automatically routed to
 the appropriate processor.
 
-### Exercise 2 — Data Pipeline
+### Exercise 2: Data Pipeline
 
 `data_pipeline.py`
 
@@ -351,4 +348,3 @@ the existing architecture.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````

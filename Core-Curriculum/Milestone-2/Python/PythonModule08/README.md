@@ -1,4 +1,3 @@
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 💊 The Matrix
@@ -38,7 +37,7 @@ The general goal is to create an isolated Python environment, manage the
 dependencies required by a project, and configure environment variables without
 hard-coding configuration directly into the source code.
 
-## 🟢 Exercise 0 — Entering the Matrix
+## 🟢 Exercise 0: Entering the Matrix
 
 The first exercise introduces **virtual environments**.
 
@@ -62,7 +61,7 @@ Install dependencies
 Work inside isolated environment
 ```
 
-## 📦 Exercise 1 — Loading Programs
+## 📦 Exercise 1: Loading Programs
 
 The second exercise focuses on **package management and dependencies**.
 
@@ -94,7 +93,7 @@ The main concepts are:
 - Reproducible environments
 - Separating project dependencies from the system Python installation
 
-## 🖥️ Exercise 2 — Accessing the Mainframe
+## 🖥️ Exercise 2: Accessing the Mainframe
 
 The final exercise focuses on **environment configuration**.
 
@@ -206,4 +205,3 @@ code is installed, configured, and prepared to run in a different environment.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````

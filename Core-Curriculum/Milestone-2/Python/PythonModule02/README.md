@@ -44,7 +44,7 @@ situations. Programs should handle errors properly and must not crash.
 
 ## 🌱 Exercises
 
-### Exercise 0 — Agricultural Data Validation
+### Exercise 0: Agricultural Data Validation
 
 `ft_first_exception`
 
@@ -98,7 +98,7 @@ The authorized functions for this exercise are:
 - `int()`
 - `print()`
 
-### Exercise 1 — Agricultural Data Validation Pipeline
+### Exercise 1: Agricultural Data Validation Pipeline
 
 This exercise continues the error-handling concepts introduced in Exercise 0
 and applies them to a larger agricultural data validation scenario.
@@ -106,7 +106,7 @@ and applies them to a larger agricultural data validation scenario.
 The focus is on handling problems inside a data pipeline while keeping the
 program running.
 
-### Exercise 2 — Different Types of Problems
+### Exercise 2: Different Types of Problems
 
 This exercise focuses on handling different kinds of errors.
 
@@ -124,7 +124,7 @@ Examples include:
 - `AttributeError`
 - `Exception`
 
-### Exercise 3 — Making Your Own Error Types
+### Exercise 3: Making Your Own Error Types
 
 This exercise introduces custom exception types.
 
@@ -134,7 +134,7 @@ created for situations that are specific to the application.
 This is useful when a program needs to communicate a more specific problem,
 for example an agricultural or sensor-related error.
 
-### Exercise 4 — Finally Block - Always Clean Up
+### Exercise 4: Finally Block - Always Clean Up
 
 The final exercise introduces the `finally` block.
 

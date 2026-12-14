@@ -1,5 +1,3 @@
-
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🃏 DataDeck
@@ -53,7 +51,7 @@ The testing scripts are located at the root of the repository.
 The exercises build on each other, so the content from previous exercises is
 used in the following ones.
 
-## 🧬 Exercise 0 — Creature Factory
+## 🧬 Exercise 0: Creature Factory
 
 The first exercise introduces the **Abstract Factory Pattern**.
 
@@ -140,7 +138,7 @@ Flameling uses Ember!
 Aquabub uses Water Gun!
 ```
 
-## ✨ Exercise 1 — Capabilities
+## ✨ Exercise 1: Capabilities
 
 The second exercise adds extra capabilities to the Creature system.
 
@@ -222,7 +220,7 @@ Shiftling returns to normal.
 The exercise continues to use the factories from Exercise 0 and extends the
 existing architecture instead of replacing it.
 
-## 🏆 Exercise 2 — Abstract Strategy
+## 🏆 Exercise 2: Abstract Strategy
 
 The final exercise introduces the **Strategy Pattern** and uses it to build a
 Creature tournament.
@@ -438,4 +436,3 @@ whole project.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````

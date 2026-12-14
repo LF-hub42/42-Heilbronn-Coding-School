@@ -92,11 +92,11 @@ Recursive backtracking was chosen because it is straightforward to implement, pr
 
 The terminal display is built with Python's `curses` library. User interactions:
 
-- **Arrow keys + Enter** — Navigate the menu
-- **Re-generate** — Generate a new maze
-- **Show/Hide path** — Animate and display the shortest solution path
-- **Rotate colors** — Cycle through color themes (42, Laurie, Elef)
-- **Quit** — Exit the program
+- **Arrow keys + Enter**: Navigate the menu
+- **Re-generate**: Generate a new maze
+- **Show/Hide path**: Animate and display the shortest solution path
+- **Rotate colors**: Cycle through color themes (42, Laurie, Elef)
+- **Quit**: Exit the program
 
 ## Reusable Module
 
@@ -152,18 +152,18 @@ print(solution)
 
 ### Roles
 
-- **ekypraio** — Maze generator (`mazegen/generator.py`), package configuration
+- **ekypraio**: Maze generator (`mazegen/generator.py`), package configuration
   (`pyproject.toml`), config parser (`core/config_parser.py`), output writer (`core/output_writer.py`)
-- **lmatthes** — Terminal display (`display/curses_display.py`), entry point
+- **lmatthes**: Terminal display (`display/curses_display.py`), entry point
   (`a_maze_ing.py`), Makefile, requirements
-- **Shared** — Configuration file format, integration, code review, git workflow
+- **Shared**: Configuration file format, integration, code review, git workflow
 
 ### Planning
 
 We started by defining a clear split: one person on the generator, one on the
 display. We worked on separate git branches and met every other day to explain
 progress, review each other's code, and integrate. The plan stayed largely on
-track — the main adjustment was spending more time than expected on the curses
+track. The main adjustment was spending more time than expected on the curses
 display and resolving merge conflicts as we integrated the two halves.
 
 ### What worked well
@@ -180,19 +180,19 @@ more explicitly about shared files like `config_parser.py` to avoid conflicts.
 
 ### Tools used
 
-- **VS Code** — Primary editor for both team members
-- **Git / GitHub** — Version control with feature branches and pull requests
-- **pip / venv** — Dependency management and isolated development environment
-- **flake8** — Code style and linting
-- **mypy** — Static type checking
-- **pytest** — Unit testing
-- **Python build** — Packaging the reusable mazegen module
+- **VS Code**: Primary editor for both team members
+- **Git / GitHub**: Version control with feature branches and pull requests
+- **pip / venv**: Dependency management and isolated development environment
+- **flake8**: Code style and linting
+- **mypy**: Static type checking
+- **pytest**: Unit testing
+- **Python build**: Packaging the reusable mazegen module
 
 ## Resources
 - [Artificial Intelligence Search Problem: Solve Maze using Breadth First Search (BFS) Algorithm](https://medium.com/@luthfisauqi17_68455/artificial-intelligence-search-problem-solve-maze-using-breadth-first-search-bfs-algorithm-255139c6e1a3)
 - [Breadth-first search](https://en.wikipedia.org/wiki/Breadth-first_search)
 - [Breadth First Search or BFS for a Graph](https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/)
-- [Curses — Terminal handling for character-cell displays](https://docs.python.org/3/library/curses.html)
+- [Curses: Terminal handling for character-cell displays](https://docs.python.org/3/library/curses.html)
 - [Python Curses Module](https://www.w3schools.com/python/ref_module_curses.asp)
 - [Creating Menu Display for Terminal](https://www.youtube.com/watch?v=zwMsmBsC1GM)
 

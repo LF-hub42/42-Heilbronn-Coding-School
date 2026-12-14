@@ -51,7 +51,7 @@ if __name__ == "__main__":
 
 ## 🌱 Exercises
 
-### Exercise 0 — Planting Your First Seed
+### Exercise 0: Planting Your First Seed
 
 `ft_garden_intro`
 
@@ -80,40 +80,40 @@ if __name__ == "__main__":
 pattern, which makes it possible to control what happens when a Python file is
 executed directly.
 
-### Exercise 1 — Garden Data Organizer
+### Exercise 1: Garden Data Organizer
 
 This exercise begins the Object-Oriented Programming part of the project.
 
 The garden data is organized using classes instead of only using individual
 variables.
 
-### Exercise 2 — Plant Growth Simulator
+### Exercise 2: Plant Growth Simulator
 
 This exercise continues working with objects and builds on the concepts
 introduced in the previous exercise.
 
 The goal is to model plant growth using an object-oriented approach.
 
-### Exercise 3 — Plant Factory
+### Exercise 3: Plant Factory
 
 This exercise continues the garden system by introducing reusable ways of
 creating plant objects.
 
 The focus is on making the code easier to reuse and extend.
 
-### Exercise 4 — Garden Security System
+### Exercise 4: Garden Security System
 
 This exercise focuses on protecting data and controlling how it can be accessed
 or changed inside the garden system.
 
-### Exercise 5 — Specialized Plant Types
+### Exercise 5: Specialized Plant Types
 
 This exercise builds on the existing classes by introducing specialized types
 of plants.
 
 It focuses on extending existing structures while keeping shared behaviour.
 
-### Exercise 6 — Garden Analytics
+### Exercise 6: Garden Analytics
 
 The final exercise brings the previous concepts together to work with garden
 data and produce useful information from it.

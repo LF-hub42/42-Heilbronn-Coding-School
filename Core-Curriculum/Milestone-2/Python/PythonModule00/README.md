@@ -37,7 +37,7 @@ required and can be checked using `mypy`.
 
 ## 🌱 Exercises
 
-### Exercise 0 — Hello Garden
+### Exercise 0: Hello Garden
 
 `ft_hello_garden`
 
@@ -49,7 +49,7 @@ The function displays:
 Hello, Garden Community!
 ```
 
-### Exercise 1 — Garden Name
+### Exercise 1: Garden Name
 
 `ft_garden_name`
 
@@ -62,7 +62,7 @@ Status: Growing well!
 
 This exercise introduces `input()` and basic string handling.
 
-### Exercise 2 — Garden Plot Area
+### Exercise 2: Garden Plot Area
 
 `ft_plot_area`
 
@@ -71,7 +71,7 @@ calculates its area.
 
 This exercise introduces integer conversion with `int()` and basic arithmetic.
 
-### Exercise 3 — Harvest Total
+### Exercise 3: Harvest Total
 
 `ft_harvest_total`
 
@@ -80,7 +80,7 @@ the total harvest.
 
 This exercise focuses on variables, input, integer conversion, and calculations.
 
-### Exercise 4 — Plant Age Check
+### Exercise 4: Plant Age Check
 
 `ft_plant_age`
 
@@ -101,7 +101,7 @@ or:
 Plant needs more time to grow.
 ```
 
-### Exercise 5 — Water Reminder
+### Exercise 5: Water Reminder
 
 `ft_water_reminder`
 
@@ -119,7 +119,7 @@ Otherwise:
 Plants are fine
 ```
 
-### Exercise 6 — Count to Harvest
+### Exercise 6: Count to Harvest
 
 `ft_count_harvest_iterative`
 `ft_count_harvest_recursive`
@@ -139,7 +139,7 @@ Harvest time!
 The recursive version can use a nested helper function, default parameters,
 or a separate helper function.
 
-### Exercise 7 — Seed Inventory
+### Exercise 7: Seed Inventory
 
 `ft_seed_inventory`
 

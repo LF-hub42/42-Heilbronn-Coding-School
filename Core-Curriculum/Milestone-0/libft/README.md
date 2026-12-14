@@ -3,7 +3,7 @@
 
 # 🧩 Libft
 
-> My first C library — 42 Heilbronn
+> My first C library: 42 Heilbronn
 
 ## 📖 About
 
@@ -175,4 +175,4 @@ The project was developed through independent work, research, and peer learning.
 
 ---
 
-*42 Heilbronn — Common Core*
+*42 Heilbronn, Common Core*

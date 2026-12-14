@@ -1,5 +1,3 @@
-
-```markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🌌 Cosmic Data
@@ -40,7 +38,7 @@ before it is processed further.
 
 ## 🌌 Exercises
 
-### Exercise 0 — Space Station Data
+### Exercise 0: Space Station Data
 
 The first exercise introduces the basic concepts of Pydantic data validation.
 
@@ -52,7 +50,7 @@ expected structure and data types.
 
 This exercise introduces the foundation for working with Pydantic models.
 
-### Exercise 1 — Alien Contact Logs
+### Exercise 1: Alien Contact Logs
 
 The second exercise focuses on **Alien Contact Logs**.
 
@@ -64,7 +62,7 @@ that are specific to the data being processed.
 
 This demonstrates how Pydantic can be used for domain-specific validation.
 
-### Exercise 2 — Space Crew Management
+### Exercise 2: Space Crew Management
 
 The final exercise focuses on **Space Crew Management**.
 
@@ -165,4 +163,3 @@ data while keeping the focus on understanding how Pydantic handles that data.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-```

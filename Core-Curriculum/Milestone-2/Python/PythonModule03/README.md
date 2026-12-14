@@ -1,5 +1,3 @@
-
-```markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🎮 Data Quest
@@ -34,7 +32,7 @@ the collection types and techniques used in each exercise.
 
 ## 🎮 Exercises
 
-### Exercise 0 — Command Quest
+### Exercise 0: Command Quest
 
 `Command Quest`
 
@@ -44,7 +42,7 @@ collections.
 The focus is on working with structured data and understanding how collections
 can be used to represent information in a program.
 
-### Exercise 1 — Score Cruncher
+### Exercise 1: Score Cruncher
 
 `Score Cruncher`
 
@@ -53,7 +51,7 @@ This exercise focuses on processing game score data.
 The goal is to work with a collection of values and extract or calculate useful
 information from the available game data.
 
-### Exercise 2 — Position Tracker
+### Exercise 2: Position Tracker
 
 `Position Tracker`
 
@@ -62,7 +60,7 @@ This exercise works with positional game data.
 The focus is on storing and processing related values using an appropriate
 Python collection.
 
-### Exercise 3 — Achievement Hunter
+### Exercise 3: Achievement Hunter
 
 `Achievement Hunter`
 
@@ -71,7 +69,7 @@ processing.
 
 It focuses on finding and working with information stored inside collections.
 
-### Exercise 4 — Inventory Master
+### Exercise 4: Inventory Master
 
 `Inventory Master`
 
@@ -80,7 +78,7 @@ This exercise works with inventory data.
 The focus is on organizing related game items and using Python collections to
 access and manage the data efficiently.
 
-### Exercise 5 — Stream Wizard
+### Exercise 5: Stream Wizard
 
 `Stream Wizard`
 
@@ -89,7 +87,7 @@ This exercise moves further into processing collections of data.
 The focus is on working with game data in a more structured way and processing
 the information efficiently.
 
-### Exercise 6 — Data Alchemist
+### Exercise 6: Data Alchemist
 
 `Data Alchemist`
 
@@ -176,4 +174,3 @@ collections can be used in practical situations.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-```

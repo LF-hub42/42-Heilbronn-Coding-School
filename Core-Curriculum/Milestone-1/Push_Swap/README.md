@@ -141,9 +141,9 @@ being allowed to use the operations provided by the project.
 
 ### Sources & Videos
 
-- [Radix Sort Tutorial](https://www.youtube.com/watch?v=XiuSW_mEn7g) — Explanation of the basic Radix Sort and bitwise logic
-- [Oceano Push_swap Guide](https://www.youtube.com/watch?v=OaG81sDEpVk) — Project structure and stack manipulation
-- Wikipedia — Radix Sort theory, complexity, and implementation concepts
+- [Radix Sort Tutorial](https://www.youtube.com/watch?v=XiuSW_mEn7g): Explanation of the basic Radix Sort and bitwise logic
+- [Oceano Push_swap Guide](https://www.youtube.com/watch?v=OaG81sDEpVk): Project structure and stack manipulation
+- Wikipedia: Radix Sort theory, complexity, and implementation concepts
 
 ## 🤖 AI Usage
 

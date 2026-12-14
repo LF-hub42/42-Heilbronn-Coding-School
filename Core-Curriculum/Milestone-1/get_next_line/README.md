@@ -2,7 +2,7 @@
 
 # 📖 get_next_line
 
-> Reading a file descriptor one line at a time — 42 Heilbronn
+> Reading a file descriptor one line at a time: 42 Heilbronn
 
 ## Description
 
@@ -472,4 +472,4 @@ The project was developed through independent work, research, and peer learning.
 
 ---
 
-42 Heilbronn — Common Core
+42 Heilbronn, Common Core

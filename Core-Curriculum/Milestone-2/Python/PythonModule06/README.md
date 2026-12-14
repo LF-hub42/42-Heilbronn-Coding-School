@@ -1,6 +1,3 @@
-
-
-````markdown
 *This project has been created as part of the 42 curriculum by ekypraio.*
 
 # 🧪 The Codex
@@ -86,7 +83,7 @@ The project builds the following package structure:
 └── ft_transmutation_2.py
 ```
 
-## 🧪 Part I — The Alembic
+## 🧪 Part I: The Alembic
 
 The first part introduces the basic Python import mechanisms.
 
@@ -187,7 +184,7 @@ Using: 'from ... import ...' structure to access elements.py
 Testing create_water: Water element created
 ```
 
-## ⚗️ Part II — Distillation
+## ⚗️ Part II: Distillation
 
 The second part introduces imports between different levels of the package.
 
@@ -239,7 +236,7 @@ Testing strength_potion: Strength potion brewed with 'Fire element created' and 
 Testing healing_potion: Healing potion brewed with 'Earth element created' and 'Air element created'
 ```
 
-## 🔮 Part III — The Great Transmutation
+## 🔮 Part III: The Great Transmutation
 
 The third part focuses on the difference between **absolute and relative
 imports**.
@@ -296,7 +293,7 @@ through the package.
 The three scripts demonstrate that different import paths can reach the same
 functionality.
 
-## 💥 Part IV — Avoid the Explosion
+## 💥 Part IV: Avoid the Explosion
 
 The final part deals with **circular dependencies**.
 
@@ -467,4 +464,3 @@ complex application logic.
 ## 🤖 AI Usage
 
 The project was developed through independent work, research, and peer learning. AI was used afterwards as a supporting tool for final review and README preparation. The implementation and project logic were written and understood by me.
-````
