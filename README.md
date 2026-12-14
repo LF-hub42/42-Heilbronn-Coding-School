@@ -1,3 +1,4 @@
+
 <img src="assets/headings/42-heilbronn.svg" alt="42 Heilbronn">
 
 I am currently studying **Software Development at 42 Heilbronn**, with a growing focus on **Python development**, alongside my foundation in **C programming**.
@@ -33,6 +34,14 @@ I started by building a strong foundation in **C programming** and have since ex
 - VS Code
 - System programming
 - Code review & peer evaluation
+- Concurrent programming & thread synchronization
+- Scheduling algorithms
+- Graph algorithms & pathfinding
+- Simulation systems
+- LLM function calling & constrained decoding
+- Structured JSON output
+- Automated testing & benchmarking
+- Dependency management
 
 <img src="assets/headings/projects.svg" alt="Projects">
 
@@ -46,9 +55,13 @@ Some of the projects I have worked on include:
 - **push_swap** — algorithmic sorting with a restricted set of stack operations
 - **Born2beroot** — Linux system administration and server configuration
 - **A-Maze-ing** — maze generation, pathfinding and problem solving with Python
-- **Milestone 3 — Codexion** — C, POSIX threads, synchronization, and FIFO/EDF scheduling ([project overview](Core-Curriculum/Milestone-3/README.md))
+- **[Codexion](Core-Curriculum/Milestone-3/Codexion/)** — C, POSIX threads, synchronization, and FIFO/EDF scheduling
+- **[Fly-in](Core-Curriculum/Milestone-3/Fly-in/)** — Python, graph algorithms, drone scheduling, capacity management and simulation
+- **[Call Me Maybe](Core-Curriculum/Milestone-3/Call-Me-Maybe/)** — Python, LLM function calling, constrained decoding and structured output
 
-These projects have allowed me to progress from low-level programming in **C** toward increasingly complex problem solving and software development with **Python**.
+[Explore Milestone 3](Core-Curriculum/Milestone-3/README.md)
+
+These projects have allowed me to progress from low-level programming in **C** toward increasingly complex problem solving and software development with **Python**, including simulation systems and AI-related applications.
 
 <img src="assets/headings/peer-learning.svg" alt="Peer-to-Peer Learning">
 
@@ -74,5 +87,5 @@ My goal is not only to learn programming languages, but to continuously improve 
 
 ---
 
-**Eleftherios Kypraios**  
+**Eleftherios Kypraios**
 42 Heilbronn

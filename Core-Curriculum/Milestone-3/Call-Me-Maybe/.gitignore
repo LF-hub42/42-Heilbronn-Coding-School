@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+data/output/
+
+*.zip
+
+# 42 subject (never commit)
+CALL-ME-MAYBE.en.subject.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]

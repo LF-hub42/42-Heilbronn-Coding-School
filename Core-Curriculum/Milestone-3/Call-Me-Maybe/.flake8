@@ -1,0 +1,3 @@
+[flake8]
+# The supplied SDK is third-party code and is audited separately.
+extend-exclude = .venv,llm_sdk
